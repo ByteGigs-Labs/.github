@@ -1,18 +1,13 @@
-# Contributing to ByteGigs Labs
+# Security policy
 
-Thanks for helping. This guide applies to every ByteGigs Labs repository unless the repository has its own CONTRIBUTING.md.
+Please **do not** open a public issue for a security vulnerability.
 
-## Getting started
+Email [info@bytegigslabs.com](mailto:info@bytegigslabs.com) with:
 
-1. Read the repository's README to run it locally.
-2. Find an issue labelled `good first issue` or `help wanted`, or open one to suggest an improvement.
-3. For anything larger than a small fix, comment on the issue first so we can agree on the approach before you write code.
-4. Open a pull request from a branch in your fork, saying what changed and why.
+- the affected repository and version or commit,
+- the steps to reproduce,
+- the impact as you understand it.
 
-## Standards
+We'll acknowledge your report and keep you updated while we fix it. Please give us a reasonable time to release a fix before disclosing it publicly.
 
-- One focused change per pull request, with tests for new behaviour.
-- Clear, descriptive commit messages.
-- All checks pass: tests, linting and dependency audits.
-- No secrets, credentials or real personal data anywhere. Use synthetic data for tests and demos.
-- At least one review before merging. We review the code, never the person.
+This policy applies to every ByteGigs Labs repository unless the repository has its own SECURITY.md.
